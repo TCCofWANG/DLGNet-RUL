@@ -1,0 +1,2 @@
+train_dataset,test_dataset,model,trainable_parameters,time,inference_time,LR,batch_size,loss_type,best_last_RMSE,score,windowsize,d_model,train,savepath,resume,resumepath,info
+FD004,FD004,DLGNet,8897,20260701-175903,5.441115412,0.0005,128,MSE,12.37848,696.37756,50,32,TRUE,./logs/FD004/DLGNet/exp1,FALSE,,CMAPSS test

@@ -1,0 +1,23 @@
+DA: false
+Data_id_N_CMAPSS: DS07
+add_noise: false
+change_len: true
+dataset_name: N_CMAPSS
+early_stop_patience: 15
+hidden_dim: 64
+info: DLGNet learning rate test
+input_length: 50
+is_diff: false
+is_minmax: true
+learning_rate_factor: 0.3
+learning_rate_patience: 10
+loss_type: MSE
+model_name: GRU_CM
+num_nodes: 20
+optimizer: Adam
+rate: 0.8
+s: 10
+sampling: 10
+save_test: false
+seed: 1
+validation: 0.1

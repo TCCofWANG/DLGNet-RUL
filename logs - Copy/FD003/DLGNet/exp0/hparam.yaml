@@ -1,0 +1,26 @@
+DA: false
+Data_id_CMAPSS: FD003
+Data_id_CMAPSS_test: FD003
+LCE_dim: 8
+MAXLIFE_CMAPSS: 125
+add_noise: false
+data_path_CMAPSS: D:/Datasets/CMAPSS
+dataset_name: CMAPSS
+dropout: 0.1
+early_stop_patience: 15
+hidden_dim: 32
+info: DLGNet test
+input_length: 50
+is_diff: false
+is_minmax: true
+learning_rate_factor: 0.3
+learning_rate_patience: 10
+loss_type: MSE
+model_name: DLGNet
+normalization_CMAPSS: minmax
+num_nodes: 14
+optimizer: Adam
+save_test: true
+seed: 2
+validation: 0.1
+z_dim: 1

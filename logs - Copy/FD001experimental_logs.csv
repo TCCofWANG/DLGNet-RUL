@@ -1,0 +1,2 @@
+train_dataset,test_dataset,model,trainable_parameters,time,inference_time,LR,batch_size,loss_type,best_last_RMSE,score,windowsize,d_model,train,savepath,resume,resumepath,info
+FD001,FD001,DLGNet,8897,20260701-171346,1.6543313884735107,0.0001,128,MSE,11.166665,213.78676,50,32,True,./logs/FD001/DLGNet/exp0,False,,DLGNet test
