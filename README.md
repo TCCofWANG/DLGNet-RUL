@@ -172,4 +172,4 @@ python main.py --dataset FD003 --mode test
 
 ## License
 
-[MIT / Apache-2.0 — confirm with co-authors]
+MIT / Apache-2.0
